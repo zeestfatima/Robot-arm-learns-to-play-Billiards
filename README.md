@@ -1,5 +1,5 @@
-# Billiards
-
+# Billiards Task
+Barebones sim of task set up in Mujoco.
 Run from the repository root with uv and Python 3.11 or newer.
 
 ```powershell
